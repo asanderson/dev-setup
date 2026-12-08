@@ -185,7 +185,7 @@ family to the right installer and packages — apt vs dnf, vendor `.deb` vs
 | Git | Latest stable git + git-lfs | git-core PPA (optional) |
 | Node.js | nvm (latest) managing Node — latest LTS + npm installed via `nvm install --lts` — plus yarn/pnpm via corepack and Bun (latest); Claude Code's JS tooling runs on these | nvm + Bun official installers, per-user (~/.nvm, ~/.bun) — no system packages, identical on every target |
 | Claude Code | Anthropic's coding CLI | Official native installer (auto-updating; npm route is deprecated) |
-| Claude Code plugins | superpowers, caveman, karpathy-skills, ecc, claude-mem, agentic-awesome-skills, gsd-core — latest releases | `claude plugin` marketplaces (each plugin's GitHub repo) |
+| Claude Code plugins | superpowers, caveman, karpathy-skills, ecc, claude-mem, agentic-awesome-skills — latest releases | `claude plugin` marketplaces (each plugin's GitHub repo) |
 | VS Code | Visual Studio Code, stable channel + curated extensions (Claude Code, Codex, Python, C/C++, Java, rust-analyzer, Ansible, YAML, Go, CodeLLDB, Remote Development/Explorer/SSH-edit, Kubernetes, Docker, AWS Toolkit, GitHub Repositories, GitLab, gitignore, GitLens) | Microsoft apt repo; extensions from the VS Code Marketplace at the newest compatible version |
 | Docker | Engine + Buildx + Compose v2, docker group, NVIDIA Container Toolkit | Official Docker repos (apt on Ubuntu/Debian; dnf on Rocky/RHEL) |
 | Podman | Rootless, daemonless containers **running as your user** — the Docker alternative; coexists with Docker (skip the `podman-docker` shim if both) | Ubuntu/Debian archives; native dnf package on Rocky/RHEL |

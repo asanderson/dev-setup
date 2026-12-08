@@ -12,10 +12,15 @@ CLAUDE_PLUGINS=(
   "affaan-m/ecc ecc@ecc"
   "thedotmack/claude-mem claude-mem@thedotmack"
   "sickn33/agentic-awesome-skills agentic-awesome-skills@agentic-awesome-skills"
+)
+
+# Dropped from the curated set (gsd-core: its marketplace stopped installing
+# on 2026-12-07). Uninstall still removes them where an earlier run put them.
+CLAUDE_PLUGINS_RETIRED=(
   "open-gsd/gsd-core gsd-core@gsd-core"
 )
 
-module_claude_plugins_describe() { echo "Claude Code plugins (superpowers, caveman, karpathy-skills, ecc, claude-mem, agentic-awesome-skills, gsd-core)"; }
+module_claude_plugins_describe() { echo "Claude Code plugins (superpowers, caveman, karpathy-skills, ecc, claude-mem, agentic-awesome-skills)"; }
 
 module_claude_plugins_install() {
   section "Claude Code plugins"
@@ -61,7 +66,7 @@ module_claude_plugins_uninstall() {
     return 0
   fi
   local spec plugin repo
-  for spec in "${CLAUDE_PLUGIN_SPECS[@]}"; do
+  for spec in "${CLAUDE_PLUGINS[@]}" "${CLAUDE_PLUGINS_RETIRED[@]}"; do
     repo="${spec%% *}"; plugin="${spec#* }"
     "$claude_bin" plugin uninstall "$plugin" >/dev/null 2>&1 || true
     "$claude_bin" plugin marketplace remove "${repo#*/}" >/dev/null 2>&1 || true

@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
   "serialNumber": "urn:uuid:9ff564b1-6fda-47b7-9128-228350d4f0d8",
-  "version": 33,
+  "version": 34,
   "metadata": {
-    "timestamp": "2026-12-08T06:34:38Z",
+    "timestamp": "2026-12-08T08:57:52Z",
     "authors": [
       {
         "name": "asanderson/dev-setup"
@@ -1132,26 +1132,6 @@
         }
       ],
       "bom-ref": "agentic-awesome-skills@agentic-awesome-skills"
-    },
-    {
-      "type": "library",
-      "name": "gsd-core@gsd-core",
-      "supplier": {
-        "name": "github.com/open-gsd/gsd-core"
-      },
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/open-gsd/gsd-core"
-        }
-      ],
-      "properties": [
-        {
-          "name": "resolution",
-          "value": "latest from the marketplace repo at install time"
-        }
-      ],
-      "bom-ref": "gsd-core@gsd-core"
     },
     {
       "type": "application",
@@ -2973,7 +2953,6 @@
         "caveman@caveman",
         "claude-mem@thedotmack",
         "ecc@ecc",
-        "gsd-core@gsd-core",
         "superpowers@superpowers-dev"
       ]
     },

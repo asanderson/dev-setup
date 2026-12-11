@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
   "serialNumber": "urn:uuid:9ff564b1-6fda-47b7-9128-228350d4f0d8",
-  "version": 34,
+  "version": 35,
   "metadata": {
-    "timestamp": "2026-12-08T08:57:52Z",
+    "timestamp": "2026-12-11T06:42:17Z",
     "authors": [
       {
         "name": "asanderson/dev-setup"
@@ -1562,7 +1562,7 @@
     {
       "type": "application",
       "name": "Apache Maven",
-      "version": "3.10.2",
+      "version": "3.10.3",
       "supplier": {
         "name": "Apache Software Foundation"
       },
@@ -1573,7 +1573,7 @@
           }
         }
       ],
-      "purl": "pkg:generic/apache-maven@3.10.2",
+      "purl": "pkg:generic/apache-maven@3.10.3",
       "properties": [
         {
           "name": "note",
@@ -1919,7 +1919,7 @@
     {
       "type": "container",
       "name": "elasticsearch",
-      "version": "9.5.7",
+      "version": "9.6.0",
       "supplier": {
         "name": "Elastic N.V."
       },
@@ -1930,7 +1930,7 @@
           }
         }
       ],
-      "purl": "pkg:docker/elasticsearch@9.5.7?repository_url=docker.elastic.co",
+      "purl": "pkg:docker/elasticsearch@9.6.0?repository_url=docker.elastic.co",
       "properties": [
         {
           "name": "note",
@@ -1942,7 +1942,7 @@
     {
       "type": "container",
       "name": "kibana",
-      "version": "9.5.7",
+      "version": "9.6.0",
       "supplier": {
         "name": "Elastic N.V."
       },
@@ -1953,7 +1953,7 @@
           }
         }
       ],
-      "purl": "pkg:docker/kibana@9.5.7?repository_url=docker.elastic.co",
+      "purl": "pkg:docker/kibana@9.6.0?repository_url=docker.elastic.co",
       "bom-ref": "kibana"
     },
     {

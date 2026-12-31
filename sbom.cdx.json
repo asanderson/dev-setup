@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
   "serialNumber": "urn:uuid:9ff564b1-6fda-47b7-9128-228350d4f0d8",
-  "version": 47,
+  "version": 48,
   "metadata": {
-    "timestamp": "2026-12-30T06:34:28Z",
+    "timestamp": "2026-12-31T06:35:23Z",
     "authors": [
       {
         "name": "asanderson/dev-setup"
@@ -2395,7 +2395,7 @@
     {
       "type": "application",
       "name": "Strata",
-      "version": "v0.2.46",
+      "version": "v0.2.47",
       "supplier": {
         "name": "Niko1221 (github.com/Niko1221/Strata)"
       },
@@ -2406,11 +2406,11 @@
           }
         }
       ],
-      "purl": "pkg:github/Niko1221/Strata@v0.2.46",
+      "purl": "pkg:github/Niko1221/Strata@v0.2.47",
       "externalReferences": [
         {
           "type": "website",
-          "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.46"
+          "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.47"
         }
       ],
       "properties": [
@@ -2424,7 +2424,7 @@
     {
       "type": "application",
       "name": "7-Zip",
-      "version": "26.06",
+      "version": "26.07",
       "supplier": {
         "name": "Igor Pavlov (github.com/ip7z/7zip)"
       },
@@ -2433,7 +2433,7 @@
           "expression": "LGPL-2.1-or-later AND BSD-3-Clause"
         }
       ],
-      "purl": "pkg:github/ip7z/7zip@26.06",
+      "purl": "pkg:github/ip7z/7zip@26.07",
       "properties": [
         {
           "name": "note",

@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
   "serialNumber": "urn:uuid:9ff564b1-6fda-47b7-9128-228350d4f0d8",
-  "version": 48,
+  "version": 49,
   "metadata": {
-    "timestamp": "2026-12-31T06:35:23Z",
+    "timestamp": "2027-01-01T06:34:37Z",
     "authors": [
       {
         "name": "asanderson/dev-setup"
@@ -2395,7 +2395,7 @@
     {
       "type": "application",
       "name": "Strata",
-      "version": "v0.2.47",
+      "version": "v0.2.48",
       "supplier": {
         "name": "Niko1221 (github.com/Niko1221/Strata)"
       },
@@ -2406,11 +2406,11 @@
           }
         }
       ],
-      "purl": "pkg:github/Niko1221/Strata@v0.2.47",
+      "purl": "pkg:github/Niko1221/Strata@v0.2.48",
       "externalReferences": [
         {
           "type": "website",
-          "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.47"
+          "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.48"
         }
       ],
       "properties": [
